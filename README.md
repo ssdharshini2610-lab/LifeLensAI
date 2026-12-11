@@ -1,16 +1,132 @@
-# React + Vite
+# 🌟 LifeLens AI – Your Life, Smarter and Simpler
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+LifeLens AI is an AI-powered personal productivity and life management application designed to make everyday life easier, smarter, and more organized.
 
-Currently, two official plugins are available:
+It helps users manage daily tasks, build healthy habits, plan study schedules, track productivity, and receive personalized AI-powered suggestions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+**GitHub Pages:** https://ssdharshini2610-lab.github.io/LifeLensAI/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Render:** https://lifelensai-frontend.onrender.com/
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🤖 **AI Assistant** – Get intelligent solutions and guidance using Google Gemini AI.
+- 📅 **Daily Planner** – Add, manage, complete, and track daily tasks.
+- 🎯 **Smart Habits** – Create and monitor daily habits.
+- 📊 **Personal Insights** – Analyze productivity and track progress.
+- 🧠 **AI Recommendations** – Receive personalized productivity suggestions.
+- 📚 **Study Planner** – Organize study schedules and learning activities.
+- 🌐 **Bilingual Support** – English and Tamil language options.
+- 🌙 **Dark and Light Mode** – Choose your preferred theme.
+- 📱 **Responsive Design** – Accessible on mobile, tablet, and desktop.
+
+## 🛠️ Technologies Used
+
+**Frontend**
+- React.js
+- Vite
+- JavaScript
+- CSS
+
+**Backend**
+- Python
+- Flask
+- Google Gemini AI
+
+**Tools & Deployment**
+- Visual Studio Code
+- Git and GitHub
+- GitHub Actions
+- GitHub Pages
+- Render
+
+## 📂 Project Structure
+
+```text
+LifeLensAI/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── backend/
+│   │   └── server.py
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## ⚙️ Run Locally
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/ssdharshini2610-lab/LifeLensAI.git
+```
+
+**2. Open the project folder**
+
+```bash
+cd LifeLensAI
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the frontend**
+
+```bash
+npm run dev
+```
+
+**5. Start the Flask backend**
+
+```bash
+python src/backend/server.py
+```
+
+## 🔐 API Configuration
+
+LifeLens AI uses the Google Gemini API for AI-powered features.
+
+- Store your API key securely in the backend `.env` file.
+- Never expose API keys in frontend code.
+- Configure `GEMINI_API_KEY` in the Render backend environment variables when deploying.
+
+## 🌍 Deployment
+
+- Frontend hosted on GitHub Pages and Render.
+- Backend hosted on Render.
+- GitHub Actions used for automated GitHub Pages deployment.
+
+## 🎯 Project Objective
+
+The objective of LifeLens AI is to integrate artificial intelligence with personal productivity tools to help users organize their routines, improve time management, develop consistent habits, and achieve their goals.
+
+## 👩‍💻 Developer
+
+**Dharshini S S**
+
+B.Tech – Artificial Intelligence and Data Science
+
+GitHub: https://github.com/ssdharshini2610-lab
+
+LinkedIn: https://linkedin.com/in/dharshini-s-s-46634238b/
+
+---
+
+⭐ If you like this project, don't forget to give it a star!
+
+**LifeLens AI – Your Life, Smarter and Simpler.** 🚀
