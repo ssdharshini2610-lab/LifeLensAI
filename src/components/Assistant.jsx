@@ -160,7 +160,7 @@ function Assistant({ tasks = [], setTasks }) {
 
     try {
       const result = await fetch(
-        'http://https://lifelensai-l786.onrender.com/analyze',
+        'https://lifelensai-l786.onrender.com/analyze',
         {
           method: 'POST',
           headers: {

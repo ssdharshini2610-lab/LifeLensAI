@@ -38,7 +38,7 @@ Keep the response clear, friendly and easy to understand.
 `
 
     try {
-      const response = await fetch('http://https://lifelensai-l786.onrender.com/analyze', {
+      const response = await fetch('https://lifelensai-l786.onrender.com/analyze', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
