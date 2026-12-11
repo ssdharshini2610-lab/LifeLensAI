@@ -119,7 +119,7 @@ Do not claim to know deadlines or actual task durations.
 `
 
     try {
-      const result = await fetch('http://127.0.0.1:5000/analyze', {
+      const result = await fetch('http://https://lifelensai-l786.onrender.com/analyze', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

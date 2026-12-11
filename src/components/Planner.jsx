@@ -112,7 +112,7 @@ Keep the schedule within the available hours.
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:5000/analyze',
+        'http://https://lifelensai-l786.onrender.com/analyze',
         {
           method: 'POST',
           headers: {
@@ -171,7 +171,7 @@ Explain the reason and recommend which task to complete first.
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:5000/analyze',
+        'http://https://lifelensai-l786.onrender.com/analyze',
         {
           method: 'POST',
           headers: {

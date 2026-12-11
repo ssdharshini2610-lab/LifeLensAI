@@ -38,7 +38,7 @@ Keep the response clear, friendly and easy to understand.
 `
 
     try {
-      const response = await fetch('http://127.0.0.1:5000/analyze', {
+      const response = await fetch('http://https://lifelensai-l786.onrender.com/analyze', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'

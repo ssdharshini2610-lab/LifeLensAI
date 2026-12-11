@@ -61,7 +61,7 @@ function WeeklyReport({ tasks = [], habits = [] }) {
     `
 
     try {
-      const response = await fetch('http://127.0.0.1:5000/analyze', {
+      const response = await fetch('http://https://lifelensai-l786.onrender.com/analyze', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ problem: prompt, language: localStorage.getItem('lifelens-language') || 'en' })
