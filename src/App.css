@@ -1,0 +1,301 @@
+
+/* Main website */
+#root {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Navigation */
+nav {
+  padding: 20px 60px;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 80px 20px 60px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  color: #1e293b;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #64748b;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.hero button {
+  background: #6366f1;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Dashboard */
+.dashboard {
+  padding: 40px 60px;
+}
+
+.dashboard h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1e293b;
+}
+
+/* Cards layout */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+/* Individual cards */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card h3 {
+  color: #334155;
+}
+
+.card p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* Button hover */
+.hero button:hover {
+  background: #4f46e5;
+}
+
+/* Mobile screen */
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .dashboard {
+    padding: 30px 20px;
+  }
+
+  nav {
+    padding: 20px;
+  }
+}
+
+/* Daily Planner */
+.planner {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.planner h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.planner p {
+  color: #777;
+}
+
+.task-input {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.task-input button {
+  padding: 12px 20px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.planner ul {
+  list-style: none;
+  padding: 0;
+}
+
+.planner li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  margin-bottom: 10px;
+  background: #f7f7ff;
+  border-radius: 8px;
+}
+
+.planner li button {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+/* Smart Habits */
+
+.habits {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.habits h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.habits p {
+  color: #777;
+}
+
+.habit-input {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.habit-input input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.habit-input button {
+  padding: 12px 20px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.habits ul {
+  list-style: none;
+  padding: 0;
+}
+
+.habits li {
+  padding: 14px;
+  margin-bottom: 10px;
+  background: #f7f7ff;
+  border-radius: 8px;
+}
+/* AI Assistant Section */
+.assistant {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+.assistant h2 {
+  color: #1e293b;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.assistant p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.assistant textarea {
+  width: 100%;
+  min-height: 150px;
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-size: 16px;
+  resize: vertical;
+  outline: none;
+}
+
+.assistant textarea:focus {
+  border-color: #6366f1;
+}
+
+.assistant button {
+  margin-top: 20px;
+  padding: 14px 24px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.assistant button:hover {
+  background: #4f46e5;
+}
+
+.assistant-response {
+  margin-top: 25px;
+  padding: 20px;
+  background: #eef2ff;
+  border-left: 4px solid #6366f1;
+  border-radius: 12px;
+}
+
+.assistant-response h3 {
+  color: #4338ca;
+  margin-bottom: 10px;
+}
+/* AI Assistant Action Plan */
+.assistant-response ol {
+  padding-left: 25px;
+  margin: 15px 0;
+}
+
+.assistant-response ol li {
+  margin-bottom: 12px;
+  color: #334155;
+  line-height: 1.7;
+}
+
+.assistant-response h3 {
+  margin-top: 20px;
+}
+
+.assistant-response h3:first-child {
+  margin-top: 0;
+}
